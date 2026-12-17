@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hubub": { "type": "http", "url": "https://hubub.xyz/mcp" }
+  }
+}
