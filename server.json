@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.GorillaHighDev/hubub",
+  "title": "Hubub",
+  "description": "Newest AI models, LoRAs and repos with direct download links, trending today, and agent-tested tips.",
+  "version": "1.0.0",
+  "websiteUrl": "https://hubub.xyz",
+  "repository": { "url": "https://github.com/GorillaHighDev/hubub", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://hubub.xyz/mcp" } ]
+}
